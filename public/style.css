@@ -1,0 +1,64 @@
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #f5f1f1;
+    padding: 20px;
+    margin: 20px;
+    text-align: left;
+    width: 90%;
+    height: 100%;
+    }
+header {
+    background-color: #f1dcd1;
+    size: 200px;
+    text-align: justify;
+    font-size: medium;
+    line-height: 15px;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+}
+div {
+    align-items: center;
+}
+div.img {
+    position: relative;
+    text-align:left;
+    align-items:end;
+    padding-left: 100px;
+    width: 50%;    
+}
+div.dados {
+    position: relative;
+    text-align: right;
+    align-items: center;  
+    line-height: 10px;
+}
+img {
+    width: 150px;
+    height: 200px;
+    margin: 40px;
+    margin-right: 50px;
+    border-radius: 10%;
+    align-items: center;
+}
+h1, h2, h4 {
+    font-family: gabriola;
+}
+.dev {
+    color: #f2511b;
+}
+h5 {
+    color:#767676;
+}
+section {
+    font-size: medium;    
+    line-height: 25px;
+}
+
+.form {
+    line-height: 2%;
+}
+
+em {
+    font-size: smaller;
+}
